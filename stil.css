@@ -1,0 +1,15 @@
+@media (prefers-reduced-motion:no-preference){.atki{animation:sark 1s cubic-bezier(.2,1.2,.4,1) both;transform-origin:50% 0}@keyframes sark{from{transform:translateY(-70%) rotate(-3deg)}}}
+*{box-sizing:border-box}
+body{margin:0;background:#15302a;color:#eef2ec;font:500 18px/1.6 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+main,header,footer{max-width:640px;margin:0 auto;padding:0 28px}
+.atki{display:block;width:min(420px,100%);height:auto;margin:0 auto 44px}
+h1{font-size:2rem;line-height:1.15;font-weight:700;margin:0 0 14px;text-wrap:balance}
+h2{font-size:1.2rem;font-weight:600;margin:38px 0 6px}
+p{margin:0 0 14px;max-width:62ch}
+.soluk{color:#a3b8ab}
+a{color:#e0b964;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #c9a04a;outline-offset:3px}
+.etiket{display:block;background:#c9a04a;color:#15302a;text-decoration:none;font-weight:600;text-align:center;padding:17px;margin:18px 0 8px;outline:1.5px dashed rgba(21,48,42,.5);outline-offset:-6px}
+.etiket:focus-visible{outline:3px solid #eef2ec;outline-offset:3px}
+footer{margin-top:52px;padding-bottom:44px;font-size:.95rem;color:#a3b8ab}
+footer a{margin-right:20px}
