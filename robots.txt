@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://batuizmirli.github.io/guesstheplayer-site/sitemap.xml
